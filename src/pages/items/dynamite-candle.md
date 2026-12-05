@@ -1,6 +1,6 @@
 ---
 templateKey: item
-title: Dynamite Candle
+title: Dynamite
 medium: Wax
 description: >-
   Dynamite shaped aromatic candle is made of wax with Rosemary fragrance. It

@@ -1,6 +1,6 @@
 ---
 templateKey: item
-title: Decoupage Bottle African Tribe during Sun Set
+title: African Tribe at Sunset
 medium: Glass Bottle, Tea Light Candle and Acrylic Paints
 description: "This beautiful decoupage bottle with an African tribe at sunset
   adds elegant look to any environment. This decoupage bottle serves dual

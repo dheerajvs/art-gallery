@@ -1,6 +1,6 @@
 ---
 templateKey: item
-title: Ajanta-Ellora
+title: Ajanta-Ellora Style
 medium: Acrylic paints on terracotta pots
 description: This beautifully hand painted "Ajanta-Ellora styled face" on
   terracotta pot looks just so beautiful when placed in any part of the house

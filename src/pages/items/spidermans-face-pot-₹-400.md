@@ -1,6 +1,6 @@
 ---
 templateKey: item
-title: Spiderman's Face Pot
+title: Spiderman
 medium: Mixed media on plastic pots
 description: "The look of these Spiderman's faced pot creates excitement and
   inspires anyone in any environment its placed. Price: ₹ 400 + Delivery

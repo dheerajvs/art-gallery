@@ -1,6 +1,6 @@
 ---
 templateKey: item
-title: Potted  Candle - Santa's Dress ₹ 125.00
+title: Santa's Dress
 medium: Wax in painted terracotta pot
 description: >-
   Santa's dress shaped hand crafted potted aromatic candle is made of wax in
@@ -8,12 +8,11 @@ description: >-
   with the pot.
 
   Price: ₹ 125.00 + Delivery
-width: '2.17'
-height: '1.77'
+width: "2.17"
+height: "1.77"
 sold: true
 available: true
 large_image: /img/candle-santa.jpg
 categories:
   - category: Candles
 ---
-

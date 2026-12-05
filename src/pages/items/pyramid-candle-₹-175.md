@@ -1,6 +1,6 @@
 ---
 templateKey: item
-title: Pyramid Candle
+title: Pyramid
 medium: Wax
 description: Pyramid shaped candle adds beauty to the ambiance as it glows
   giving a glimpse of Egyptian Pyramids. Weighs approximately 115gms. Price ₹

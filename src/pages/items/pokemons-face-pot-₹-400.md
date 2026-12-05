@@ -1,17 +1,15 @@
 ---
 templateKey: item
-title: Pokemon's Face Pot ₹ 400
+title: Pokemon's Face Pot
 medium: Mixed media on plastic pots
-description: >-
-  This cute little Pocket Monster Pokemon's face is just so adorable to brighten
-  up the décor in any part of the house . Price: ₹ 400 + Delivery (*Note*: Plant
-  not included)
-width: '4.4'
-height: '4.2'
-sold: false
+description: "This cute little Pocket Monster Pokemon's face is just so adorable
+  to brighten up the décor in any part of the house . Price: ₹ 400 + Delivery
+  (*Note*: Plant not included)"
+width: "4.4"
+height: "4.2"
+sold: true
 available: true
 large_image: /img/pokemon-face-pot.jpg
 categories:
   - category: Garden Decor
 ---
-

@@ -1,6 +1,6 @@
 ---
 templateKey: item
-title: Dahlia Flower Candle
+title: Dahlia Flower
 medium: Wax
 description: >-
   Dahlia flower shaped aromatic candle is made of paraffin wax with Rose

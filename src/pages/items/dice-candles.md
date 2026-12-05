@@ -1,6 +1,6 @@
 ---
 templateKey: item
-title: Dice Candles
+title: Dice
 medium: Wax
 description: >-
   Dice shaped aromatic candles is made of wax with Tea Tree fragrance. These 2

@@ -1,16 +1,14 @@
 ---
 templateKey: item
-title: Bottled Aromatic Candle - Rosemary ₹ 350
+title: Bottled Aromatic Candle - Rosemary
 medium: Aromatic wax in bottle
-description: >-
-  Rosemary fragrant decorated bottle candle is a delight as it glows. It weighs
-  approximately 280gms. Price: ₹ 350 + Delivery
-width: '2'
-height: '4'
+description: "Rosemary fragrant decorated bottle candle is a delight as it
+  glows. It weighs approximately 280gms. Price: ₹ 350 + Delivery"
+width: "2"
+height: "4"
 sold: true
 available: true
 large_image: /img/bottled-candle.jpg
 categories:
   - category: Candles
 ---
-

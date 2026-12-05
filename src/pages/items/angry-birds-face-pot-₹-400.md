@@ -1,6 +1,6 @@
 ---
 templateKey: item
-title: Angry Bird's Face Pot
+title: Angry Bird
 medium: Mixed media on plastic pots
 description: "The look of these Angry Bird's faced pot brings inn energy in any
   environment its placed. Price: ₹ 400 + Delivery (*Note*: Plant not included)"

@@ -1,17 +1,15 @@
 ---
 templateKey: item
-title: Pillar Orange Flower Candle ₹ 175
+title: Pillar Orange Flower Candle
 medium: Jasmine aromatic wax
-description: >-
-  Jasmine fragrant flower shaped pillar candle with a gist of gold paint adds a
-  special beauty as it glows. Weighs approximately 125gms. Price ₹ 175 +
-  Delivery
-width: '2'
-height: '3'
+description: Jasmine fragrant flower shaped pillar candle with a gist of gold
+  paint adds a special beauty as it glows. Weighs approximately 125gms. Price ₹
+  175 + Delivery
+width: "2"
+height: "3"
 sold: true
 available: true
 large_image: /img/orange-gold-flower-candle.jpg
 categories:
   - category: Candles
 ---
-

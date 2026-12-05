@@ -1,6 +1,6 @@
 ---
 templateKey: item
-title: 3 Storey Building
+title: Old Building
 medium: Mixed media on brick
 description: This unique painting of a building on brick adds beauty to your home decor.
 width: "4"

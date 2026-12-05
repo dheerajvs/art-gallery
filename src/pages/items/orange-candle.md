@@ -1,6 +1,6 @@
 ---
 templateKey: item
-title: Sliced Orange Candle
+title: Sliced Orange
 medium: Wax
 description: >-
   Sliced Orange aromatic candle is made of wax with the fragrance of real

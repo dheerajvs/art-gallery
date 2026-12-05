@@ -1,6 +1,6 @@
 ---
 templateKey: item
-title: Minion's Face Pot
+title: Minion
 medium: Mixed media on plastic pots
 description: "Tiny yellow henchmen minions to brightens up your home. Price: ₹
   400 + Delivery (*Note*: Plant not included)"

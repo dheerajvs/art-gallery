@@ -1,6 +1,6 @@
 ---
 templateKey: item
-title: Coconut  Candle
+title: Coconut
 medium: Wax in Coconut Shell
 description: >-
   Cut Coconut shaped candle is made of wax in real coconut shell and added

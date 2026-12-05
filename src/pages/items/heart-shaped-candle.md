@@ -1,6 +1,6 @@
 ---
 templateKey: item
-title: Red Rose Heart Candle
+title: Red Rose Heart
 medium: Wax
 description: >-
   Red roses heart shaped aromatic candle is made of wax with Rose fragrance.

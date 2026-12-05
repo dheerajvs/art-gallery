@@ -1,6 +1,6 @@
 ---
 templateKey: item
-title: Hello Kitty's Face
+title: Hello Kitty
 medium: Mixed media on plastic pots
 description: "This cute looking white kitty's face is just so adorable to
   brighten up the décor in any part of the house . Price: ₹ 400 + Delivery

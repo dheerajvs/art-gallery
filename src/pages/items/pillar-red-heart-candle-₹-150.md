@@ -1,6 +1,6 @@
 ---
 templateKey: item
-title: Pillar Red Heart Candle
+title: "Pillar: Red Heart"
 medium: Jasmine aromatic wax
 description: Jasmine fragrant heart shaped pillar candle with a gold beaded
   string at the base adds a romantic feel as it glows. Weighs approximately

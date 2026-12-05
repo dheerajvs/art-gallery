@@ -1,6 +1,6 @@
 ---
 templateKey: item
-title: "Elephants: Tanjore Style Painting"
+title: "Elephants: Tanjore Painting Style "
 medium: Acrylic paints on soft silk and 3-D emboser
 description: A graceful Tanjore painting inspired blouse featuring twin
   elephants framed by ornate floral vines, lotus motifs and rich golden

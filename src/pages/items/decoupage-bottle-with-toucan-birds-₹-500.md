@@ -1,6 +1,6 @@
 ---
 templateKey: item
-title: Decoupage Bottle with Toucan Birds
+title: Toucan Birds
 medium: Glass Bottle, Tea Light Candle and Acrylic Paints
 description: "This beautiful decoupage bottle with Toucan birds adds elegant
   look to any environment. This decoupage bottle serves dual purpose as a Tea

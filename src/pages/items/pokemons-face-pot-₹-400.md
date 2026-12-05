@@ -1,6 +1,6 @@
 ---
 templateKey: item
-title: Pokemon's Face Pot
+title: Pokemon
 medium: Mixed media on plastic pots
 description: "This cute little Pocket Monster Pokemon's face is just so adorable
   to brighten up the décor in any part of the house . Price: ₹ 400 + Delivery

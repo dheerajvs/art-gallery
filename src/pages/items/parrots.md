@@ -1,6 +1,6 @@
 ---
 templateKey: item
-title: "Parrots: Tanjore Painting Style"
+title: "Parrots: Tanjore Style Painting"
 medium: Fabric Paints and 3D embosser
 description: These beautiful tanjore painting of parrots looks elegant on any
   silk saree blouses giving an ethnic, traditional look to suit the festive

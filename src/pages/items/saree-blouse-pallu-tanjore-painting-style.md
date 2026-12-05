@@ -1,6 +1,6 @@
 ---
 templateKey: item
-title: "Parrots: Tanjore painting style"
+title: "Parrots: Tanjore Painting Style"
 medium: Acrylic paints on raw silk and 3-D emboser
 description: "Hand painted saree blouse in Tanjore painting style is just
   elegant for festive occasions. This blouse can be draped with any printed or

@@ -1,6 +1,6 @@
 ---
 templateKey: item
-title: Coconut  Candle ₹ 200.00
+title: Coconut  Candle
 medium: Wax in Coconut Shell
 description: >-
   Cut Coconut shaped candle is made of wax in real coconut shell and added
@@ -9,12 +9,11 @@ description: >-
 
 
   Price: ₹ 200.00 + Delivery
-width: '3.6'
-height: '2.4'
+width: "3.6"
+height: "2.4"
 sold: true
 available: false
 large_image: /img/coconut-cancle.jpg
 categories:
   - category: Candles
 ---
-

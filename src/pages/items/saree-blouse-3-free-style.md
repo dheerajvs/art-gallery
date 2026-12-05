@@ -1,6 +1,6 @@
 ---
 templateKey: item
-title: "Saree Blouse 3: Free Style"
+title: Swans - Free Style
 medium: Acrylic painting on soft silk
 description: A vibrant free-style painted blouse featuring elegant swans
   surrounded by bold floral motifs in striking scarlet red to match the saree
